@@ -8,6 +8,13 @@ haul ammo to empty turrets, repair what breaks, pick each other up, and hold on 
 
 This is an early test build. It's here so you can play it and tell us what's fun and what isn't.
 
+## Teaser
+
+[![Teaser preview: "So has the swarm." Click for the full video.](media/teaser-preview.webp)](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.1.0-playtest.1/dropshippers-teaser-1080p.mp4)
+
+**[Watch the teaser](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.1.0-playtest.1/dropshippers-teaser-1080p.mp4)** (50 seconds, with sound, 63 MB) ·
+[smaller version for phones and chats](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.1.0-playtest.1/dropshippers-teaser-720p.mp4) (15 MB)
+
 ![The title menu](media/title-menu.jpg)
 
 | ![Hold: wave 3 closes in on the reactor](media/hold-wave.jpg) | ![Delivery run: "Cover me!" while carrying goods](media/delivery-run-escort.jpg) | ![The Breacher, the boss of the final wave](media/breacher-boss.jpg) |
