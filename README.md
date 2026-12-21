@@ -3,55 +3,61 @@
 **The galaxy's most dangerous side hustle.**
 
 DROPSHIPPERS is a co-op top-down shooter for 1 to 5 players. A dropship puts your crew down on a hostile moon with a
-job to do. Between attacks you build walls, turrets and sensors. When the swarm comes, you keep all of it running:
-haul ammo to empty turrets, repair what breaks, pick each other up, and hold on until the dropship is back.
+delivery contract. An armoured truck, the Hauler, rolls along the road with the parcels on its bed. You walk beside it
+through a swarm of hundreds, carry the parcels to each customer's door by hand, and get everyone and the truck out on
+the dropship at the end.
 
-This is an early test build. It's here so you can play it and tell us what's fun and what isn't.
+This is an early test build. It's here so you can play it and tell us what's fun and what isn't. Bots fill any seat
+nobody takes, so you can play alone too.
 
-## Playtest 2
+## Playtest 3
 
-**The newest build, from 20 December 2026:**
-**[dropshippers-playtest-2.zip](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.2.0-playtest.2/dropshippers-playtest-2.zip)** (362 MB) ·
-[release notes](https://github.com/denisulmer/dropshippers-playtest/releases/tag/v0.2.0-playtest.2). Playtest 1 and every other build are on the
-[Releases page](https://github.com/denisulmer/dropshippers-playtest/releases).
+**The newest build, from 21 December 2026:**
+**[dropshippers-playtest-3.zip](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.3.0-playtest.3/dropshippers-playtest-3.zip)** (361 MB) ·
+[release notes](https://github.com/denisulmer/dropshippers-playtest/releases/tag/v0.3.0-playtest.3). Playtests 1 and 2 and every other build are
+on the [Releases page](https://github.com/denisulmer/dropshippers-playtest/releases).
 
-New since playtest 1:
+Nearly everything is new: playtest 3 is a different game from the one you played before.
 
-- **Sound and music**, with separate volumes in SETTINGS.
-- **Five classes**, each with its own gun and two abilities. Find out for yourself what they do.
-- **Grenades** for everyone, and grenade crates from the dropship.
-- **A real difficulty ramp:** wave 1 is a warm-up, every wave after it is clearly harder.
-- **Turrets get dearer** the more you have, and can be **upgraded** once.
-- **Hits you can feel:** every hit shows, and it pushes the enemy back and slows it for a moment.
-- **A new look:** new lighting, a whole new moon, creatures built from scans of real animals and a new crew.
-- **Smoother frames** and four **graphics presets**, Low to Ultra.
-- **A new interface** with a pause menu, UI scale and colour-blind safe team colours.
+- **The Contract** replaces Hold and the delivery run. No more building walls and turrets: you escort the Hauler,
+  hand parcels over at the doors, and call the dropship when you're ready to leave.
+- **The swarm:** hundreds of small creatures that die in one hit, coming in waves with quiet stretches between them,
+  and a few special creatures that each go after something different. Watch your parcels.
+- **New controls:** everyone can dash, throw with an aiming arc, and ping. Each class has one ability, on Q. F is a
+  call-in the whole crew shares.
+- **Gamepad** support in matches, with optional aim assist.
+- **Payday:** after each contract, a report with your pay, tips and a star rating from every customer. Pay goes into a
+  wallet that is saved between contracts. Before a contract you pick one of three offers on the contract board.
+
+| ![At a customer: parcels to the door, "Cover me!"](media/pt3-stop.jpg) | ![The extraction: hold the pad until lift-off](media/pt3-extraction.jpg) |
+|:---:|:---:|
+| At a customer: carry the parcels to the door | The extraction: be in the ring at lift-off |
+| ![Payday: pay, tips and a review from every customer](media/pt3-report.jpg) | ![The contract board: pick one of three offers](media/pt3-board.jpg) |
+| Payday: pay, tips and the customers' reviews | The contract board |
 
 ## Teaser
+
+The teaser shows playtest 1, before the Contract.
 
 [![Teaser preview: "So has the swarm." Click for the full video.](media/teaser-preview.webp)](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.1.0-playtest.1/dropshippers-teaser-1080p.mp4)
 
 **[Watch the teaser](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.1.0-playtest.1/dropshippers-teaser-1080p.mp4)** (50 seconds, with sound, 63 MB) ·
 [smaller version for phones and chats](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.1.0-playtest.1/dropshippers-teaser-720p.mp4) (15 MB)
 
-![The title menu of playtest 2](media/title.jpg)
-
-| ![Hold: wave 5, the swarm at the reactor](media/wave-5.jpg) | ![Delivery run: "Cover me!" while carrying goods](media/delivery-run.jpg) | ![The Breacher charges, its lane lit up](media/breacher-charge.jpg) |
-|:---:|:---:|:---:|
-| Hold: wave 5 reaches the reactor | Delivery run: "Cover me!" | The Breacher charges: get out of its lane |
-
 ## Download and start it
 
 For **Windows 10 or 11, 64-bit**.
 
-1. Download **[dropshippers-playtest-2.zip](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.2.0-playtest.2/dropshippers-playtest-2.zip)**
-   (362 MB). All builds are on the [Releases page](https://github.com/denisulmer/dropshippers-playtest/releases).
+1. Download **[dropshippers-playtest-3.zip](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.3.0-playtest.3/dropshippers-playtest-3.zip)**
+   (361 MB). All builds are on the [Releases page](https://github.com/denisulmer/dropshippers-playtest/releases).
 2. Right-click the zip and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `dropshippers-playtest-2` folder and double-click **dropshippers.exe**.
-4. A short studio intro plays (any key skips it), then the title menu. Pick **PLAY**, choose your **CLASS**, the
-   **MISSION** and how many **BOTS** come along (Left/Right or a click changes a line), then **START**.
+3. Open the `dropshippers-playtest-3` folder and double-click **dropshippers.exe**.
+4. A short studio intro plays (any key skips it), then the title menu. Pick **PLAY**, choose your **CLASS**, one of
+   the three **CONTRACT** offers and how many **BOTS** come along (Left/Right or a click changes a line), then
+   **START**.
 
-**SETTINGS** has the graphics presets, fullscreen, vsync, UI scale, team colours, screen shake and the volumes.
+**SETTINGS** has the graphics presets, fullscreen, vsync, UI scale, team colours, the volumes, and under
+**GAMEPLAY** screen shake, aim assist and lazy aim.
 
 ### If Windows blocks it
 
@@ -64,7 +70,7 @@ The game isn't signed with a certificate yet, so Windows doesn't know who publis
   1. Get the official **Godot 4.8** from godotengine.org:
      [godotengine.org/download/archive/4.8-stable](https://godotengine.org/download/archive/4.8-stable/). Pick the
      standard **Windows 64-bit** download (not .NET), `Godot_v4.8-stable_win64.exe.zip`.
-  2. Unzip `Godot_v4.8-stable_win64.exe` into the `dropshippers-playtest-2` folder, next to `dropshippers.exe`.
+  2. Unzip `Godot_v4.8-stable_win64.exe` into the `dropshippers-playtest-3` folder, next to `dropshippers.exe`.
   3. Double-click **Play Dropshippers.cmd**.
 
   You don't need to change any Windows security settings for this.
@@ -76,70 +82,89 @@ Our estimate; the game has only been measured on a fast PC so far, so tell us ho
 - A graphics card from about 2016 on that does Vulkan or DirectX 12: something like a GeForce GTX 1050 Ti or a
   Radeon RX 570 on Low, a GeForce GTX 1660 or a Radeon RX 580 for Medium (the default) at 60 frames a second at
   1080p. Older cards start in a simpler mode by themselves. Built-in laptop graphics will probably struggle.
-- A processor with 4 cores, 8 GB of memory and about 1 GB free on the disk.
+- A processor with 4 cores (the host's PC also runs the bots, the swarm and the match for everyone), 8 GB of memory
+  and about 1 GB free on the disk.
 
 ## Controls
 
-Keyboard and mouse. A gamepad only works in the menus so far.
+Keyboard and mouse, or a gamepad. Whichever you touched last is the one that aims.
 
-| Key | What it does |
-|---|---|
-| WASD or arrow keys | move |
-| mouse | aim |
-| left mouse | fire. Carrying a crate: throw it (to a teammate, into a turret, into the bunker) |
-| R | reload |
-| hold E | the job in front of you: pick up ammo, scrap, goods or a grenade crate, refill a turret, repair, restart the reactor, revive a teammate, deliver goods at the bunker |
-| G | throw a grenade at the mouse |
-| Q and F | your class's two abilities |
-| 1 / 2 / 3 | when you can build: wall (5 scrap), turret (from 50, dearer for every turret standing), sensor (25). The same key or Esc puts it away |
-| left mouse while building | place it. Hold and drag for a row of walls. A turret placed on a turret upgrades it (50) |
-| right mouse while building | sell what is under the cursor |
-| Enter | ready: the next wave starts early once everyone is |
-| Esc | put away what you are placing, otherwise pause. Alone, the game stops; with other people it goes on |
-| F1 | statistics, with frames per second |
+| Keyboard and mouse | Gamepad | What it does |
+|---|---|---|
+| WASD or arrow keys | left stick | move |
+| mouse | right stick | aim. On a gamepad, with the right stick at rest you face the way you walk |
+| left mouse (hold) | RT | fire. Your gun reloads by itself; while you carry a parcel you fire a sidearm |
+| right mouse: hold to aim, let go to throw | LT: hold and let go | throw. Empty-handed it's a grenade, and the ring shows where it will hit. Carrying, it's the parcel: a teammate where you aim catches it |
+| G | LB | throw a grenade at once, where you aim |
+| Space | B | dash: a quick hop out of trouble |
+| hold E | A | the job in front of you: take a parcel off the Hauler's bed, hand it over at a customer's door, pick up a dropped parcel, revive a teammate, repair the Hauler, pull a lever at a fork, put out a fire. At the cab: floor it (faster for a while, but the engine heats up) or call the dropship on the radio |
+| Q | RB | your class's ability |
+| F | Y | the crew's call-in |
+| V or middle mouse | d-pad up or R3 | ping: marks a spot for everyone. Carrying a parcel, hurt or down, a ping calls for cover |
+| R | X | reload early |
+| Esc | Start | pause. Alone, the game stops; with other people it goes on |
+| F1 | | statistics, with frames per second |
+
+**AIM ASSIST** (SETTINGS, GAMEPLAY) gently pulls a gamepad's shots towards the nearest enemy; **LAZY AIM** lets the
+gun pick the nearest enemy ahead while the right stick is at rest.
 
 F2 to F7 are test keys (cheats and a debug look). Please leave them alone so your verdict is about the real game.
 
-## The two missions
+## A contract
 
-**Hold.** Defend the reactor through five waves while the dropship brings scrap between them. Wave 1 is a warm-up;
-every wave after it is clearly harder. In the final wave the Breacher boss leads the attack: hold out until the last
-delivery lands.
+1. **The drop.** You land beside the Hauler with the swarm already close. The Hauler only rolls while the crew is near
+   it, and it slows down if most of you wander off.
+2. **The road.** The swarm comes and goes: quiet stretches, a build-up, then a horde from one side, announced on the
+   radio. At a fork, pull a lever to choose the road, or the Hauler takes the main one.
+3. **Customers.** At each stop the Hauler parks at the curb. Take the parcels off the bed, carry them to the door and
+   hand them over (hold E in the door zone). When the last one is in, the customer signs for a few seconds while
+   someone stands in the door. The swarm knows you've stopped. One stop on the way is optional: more pay, more heat.
+4. **The special parcel.** One parcel on each contract is alive, worth a lot, and doesn't like being woken.
+5. **The extraction.** At the turn-off, call the dropship on the cab radio. Then drive to the pad and hold it through
+   the biggest wave of the run, keep the winch hooked on, and be inside the ring at lift-off. Whoever isn't gets left
+   behind.
 
-**Delivery run.** Carry 18 crates of goods from the landing pad to the bunker while the swarm gets angrier with time,
-deliveries and gunfire. Then everyone to the pad for the extraction: whoever isn't on it gets left behind. To try a
-bunker that can be destroyed, start the game with **Bunker can fall.cmd** in the game folder; only the host's setting
-counts.
+Downed players bleed out unless someone holds E on them. A player who bleeds out comes back in an insurance drop pod,
+as long as the crew has claims left. The contract fails if everyone is down at once or the Hauler burns out (a
+breakdown nobody repairs in time).
 
-Both end with a mission report: what happened, a highlight for each player, and a 1 to 5 star review from the
-customer.
+### Payday
+
+The report after a contract shows what you earned: a fee for each customer, the parcels' worth (less what got dented,
+dropped or stolen), tips for good work, and costs for claims, breakdowns and lateness. Each customer gives a 1 to 5
+star review. At some stops everyone picks a perk for the rest of the contract; you have a few seconds, so pick
+quickly.
+
+Your pay goes into a wallet that's kept between contracts. On the PLAY page, **CONTRACT** chooses one of three offers.
+Each has its own road and maybe a twist, and the board shows what each one pays. You get a new board after every
+contract.
 
 ## The crew
 
-Five classes: **Rifleman**, **Heavy**, **Engineer**, **Courier** and **Medic**. Each has its own gun and two
-abilities, and the card on the PLAY page says what the class is good at. Everyone can still do every job; a class
-does some of them better.
-
-Everyone has grenades. The dropship brings grenade crates: hold E at one to fill up, or with a full belt pick it up
-and carry or throw it to someone who needs it. Carrying a crate is quicker than throwing it ahead and running after
-it; throw it for the last few metres, or pass it to a teammate close by.
+The five classes from playtest 2 are back: **Rifleman**, **Heavy**, **Engineer**, **Courier** and **Medic**, each with
+its own gun and one ability on Q now. The card on the PLAY page says what each class is good at. We won't tell you
+more: finding out is part of the fun. Everyone can still do every job; each class just does some of them better. Bots
+each take a different class, never the host's.
 
 ## Playing together
 
-Up to five players, and the host can fill empty seats with bots. Everyone needs this same build: playtest 1 can't
+Up to five players, on the same network or over the internet. Everyone needs this same build: playtests 1 and 2 can't
 join it.
 
-- **The host** picks **PLAY**, sets **CLASS**, **MISSION** and **BOTS**, then **HOST**. The match starts at once, so
-  the others join right away. Bots don't give up their seat when someone joins, so set BOTS to the seats nobody will
-  take. The first time, Windows asks whether to allow public and private networks to access DROPSHIPPERS: click
-  **Allow** (on Windows 10: **Allow access**, with private networks ticked). Until someone does, Windows keeps
-  everyone else out, over Tailscale too.
+- **The host** picks **PLAY**, sets **CLASS**, **CONTRACT** and **BOTS**, then **HOST**. The match starts at once, so
+  the others join right away (they can also join later). Bots don't give up their seat when someone joins, so set BOTS
+  to the seats nobody will take: no bots if five people play. The first time, Windows asks whether to allow public and
+  private networks to access DROPSHIPPERS: click **Allow** (on Windows 10: **Allow access**, with private networks
+  ticked). Until someone does, Windows keeps everyone else out, over Tailscale too.
 - **Same network (LAN):** the host finds their address with `ipconfig` (the "IPv4 Address", something like
-  `192.168.1.23`). Everyone else picks **PLAY**, then **JOIN**, types that address and presses Enter or **CONNECT**.
+  `192.168.1.23`). Everyone else picks **PLAY**, then **JOIN**, types that address under "THE HOST'S ADDRESS" and
+  presses Enter or **CONNECT**.
 - **Over the internet, the easy way:** Tailscale, free, with no router settings. The steps are below.
 - **Over the internet, if you know your router:** the host forwards **UDP port 24500** on their router to their PC.
   Friends then join the host's public IP address the same way. Need a different port? Everyone starts the game with
   `dropshippers.exe -- --port=24600` (any free port, the same for all).
+
+Keep the host's game window in front: behind other windows it slows down, and the match with it.
 
 ### Over the internet with Tailscale
 
@@ -161,26 +186,36 @@ has changed Tailscale's access controls, they must let shared users in on UDP po
 
 ## What we'd like to know
 
-1. **Difficulty and the early waves.** Too easy, too hard, about right? Does wave 1 feel like a warm-up?
-2. **The jump at wave 2.** It now comes all at once. A good step up, or a wall?
-3. **Hits and stagger.** Do your shots feel like they land? Enemies get pushed back and slowed when hit: does that
-   feel good, or do they slide around?
-4. **The night.** Too dark? Can you always see the enemies, the crates and where to go?
-5. **The camera.** Its angle and how far you can see: anything you wished you could see?
-6. **Performance.** Your graphics card and processor, the preset you used, and whether it ran smoothly (F1 shows the
-   frames per second). Stutters, and when they happened.
-7. **Your class.** Which did you play, and did you find your job in the team?
-8. **Anything confusing:** something you didn't understand, couldn't find, or found out too late.
+Play a few contracts: alone with bots, and with friends if you can. After each one, please note:
+
+1. **A rating** from 1 to 5, and would you go again? Yes or no is enough.
+2. **The swarm.** Its size and its look. Too many, too few? Can you read what's coming at you, and from where?
+3. **The quiet and the busy stretches.** Does the road between customers feel tense, or empty? Do the hordes feel
+   fair?
+4. **Escorting the Hauler.** Did walking with it feel like a job, or like babysitting? Did you ever pull a lever,
+   floor it, or take the optional stop, and was it worth it?
+5. **Carrying parcels.** Handing over at the door, throwing parcels to each other, losing them to the swarm. Fun, or
+   a chore?
+6. **The extraction.** Tense in a good way? Did anyone get left behind, and did that feel fair?
+7. **The controls**, keyboard or gamepad: dash, throw, ping, your ability and the call-in. Anything awkward?
+8. **Friendly fire.** Grenades hurt the crew. Did that cause funny moments or just annoying ones?
+9. **The bots.** Did they help, or get in your way?
+10. **Payday and the board.** Did the stars and the pay match how the contract went?
+11. **Performance.** Your graphics card and processor, the preset you used, and whether it ran smoothly (F1 shows the
+    frames per second), especially in the biggest hordes.
+12. **Anything confusing:** something you didn't understand, couldn't find, or found out too late.
 
 ## Known issues
 
-- No gamepad in matches, only in the menus.
+- A contract that goes well lasts 9 to 10 minutes, a little shorter than we're aiming for.
+- Bots don't open wrecks by the road. They leave those to people.
 - The very first start can show a black screen for up to a minute after the studio intro. Later starts reach the
   title menu in about 10 seconds.
 - Behind other windows the game drops to about 30 frames per second. Keep the host's game window in front.
 - The team shows as P1 to P5, not your names.
-- The crew don't flinch when hit and don't crawl when down yet.
+- No voice for the radio yet: Dispatch's lines are text.
 - In the simpler graphics mode (cards without Vulkan or DirectX 12) the night looks flatter and the creatures paler.
+- The window's title says "(DEBUG)": this is a test build.
 
 If something breaks, the game writes a log to `%APPDATA%\Godot\app_userdata\BROODLOCK\logs\godot.log`. Paste that
 path into the Explorer address bar to find it, and send it along with your feedback.
