@@ -10,24 +10,23 @@ the dropship at the end.
 This is an early test build. It's here so you can play it and tell us what's fun and what isn't. Bots fill any seat
 nobody takes, so you can play alone too.
 
-## Playtest 3
+## Playtest 4D · Special Delivery
 
-**The newest build, from 21 December 2026:**
-**[dropshippers-playtest-3.zip](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.3.0-playtest.3/dropshippers-playtest-3.zip)** (361 MB) ·
-[release notes](https://github.com/denisulmer/dropshippers-playtest/releases/tag/v0.3.0-playtest.3). Playtests 1 and 2 and every other build are
-on the [Releases page](https://github.com/denisulmer/dropshippers-playtest/releases).
+**[Download Playtest 4D for Windows](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.4.0-playtest.4d/dropshippers-playtest-4d.zip)** (372 MB) ·
+[Release notes and checksum](https://github.com/denisulmer/dropshippers-playtest/releases/tag/v0.4.0-playtest.4d) ·
+[Earlier builds](https://github.com/denisulmer/dropshippers-playtest/releases)
 
-Nearly everything is new: playtest 3 is a different game from the one you played before.
+Meet in orbit, check your assigned route and spend the company’s money together. Try a second contract with
+the same crew to see how your purchases change the run.
 
-- **The Contract** replaces Hold and the delivery run. No more building walls and turrets: you escort the Hauler,
-  hand parcels over at the doors, and call the dropship when you're ready to leave.
-- **The swarm:** hundreds of small creatures that die in one hit, coming in waves with quiet stretches between them,
-  and a few special creatures that each go after something different. Watch your parcels.
-- **New controls:** everyone can dash, throw with an aiming arc, and ping. Each class has one ability, on Q. F is a
-  call-in the whole crew shares.
-- **Gamepad** support in matches, with optional aim assist.
-- **Payday:** after each contract, a report with your pay, tips and a star rating from every customer. Pay goes into a
-  wallet that is saved between contracts. Before a contract you pick one of three offers on the contract board.
+- **Rail yards** give you a choice. Send the cart quietly or risk damage and a swarm for a faster delivery and a tip.
+- **The Garage** lets you buy armour for the Hauler or kit for one courier from the same account.
+- **Combat and cargo** have new visual cues. Pause between rifle bursts to line up a penetrating shot.
+  When the swarm closes in, a white chevron marks your own character.
+
+### Screenshots from Playtest 3
+
+The earlier build showed a contract board. In 4D the crew prepares for an assigned route in orbit.
 
 | ![At a customer: parcels to the door, "Cover me!"](media/pt3-stop.jpg) | ![The extraction: hold the pad until lift-off](media/pt3-extraction.jpg) |
 |:---:|:---:|
@@ -48,13 +47,12 @@ The teaser shows playtest 1, before the Contract.
 
 For **Windows 10 or 11, 64-bit**.
 
-1. Download **[dropshippers-playtest-3.zip](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.3.0-playtest.3/dropshippers-playtest-3.zip)**
-   (361 MB). All builds are on the [Releases page](https://github.com/denisulmer/dropshippers-playtest/releases).
+1. Download **[dropshippers-playtest-4d.zip](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.4.0-playtest.4d/dropshippers-playtest-4d.zip)**
+   (372 MB). All builds are on the [Releases page](https://github.com/denisulmer/dropshippers-playtest/releases).
 2. Right-click the zip and choose **Extract All**. Don't start the game from inside the zip.
-3. Open the `dropshippers-playtest-3` folder and double-click **dropshippers.exe**.
-4. A short studio intro plays (any key skips it), then the title menu. Pick **PLAY**, choose your **CLASS**, one of
-   the three **CONTRACT** offers and how many **BOTS** come along (Left/Right or a click changes a line), then
-   **START**.
+3. Open the `dropshippers-playtest-4d` folder and double-click **dropshippers.exe**.
+4. Press any key to skip the intro. Choose **PLAY**, your **CLASS** and the number of **BOTS**, then **START**
+   for solo play. In orbit, review the route, visit the **GARAGE** and choose **DROP IN**.
 
 **SETTINGS** has the graphics presets, fullscreen, vsync, UI scale, team colours, the volumes, and under
 **GAMEPLAY** screen shake, aim assist and lazy aim.
@@ -70,7 +68,7 @@ The game isn't signed with a certificate yet, so Windows doesn't know who publis
   1. Get the official **Godot 4.8** from godotengine.org:
      [godotengine.org/download/archive/4.8-stable](https://godotengine.org/download/archive/4.8-stable/). Pick the
      standard **Windows 64-bit** download (not .NET), `Godot_v4.8-stable_win64.exe.zip`.
-  2. Unzip `Godot_v4.8-stable_win64.exe` into the `dropshippers-playtest-3` folder, next to `dropshippers.exe`.
+  2. Unzip `Godot_v4.8-stable_win64.exe` into the `dropshippers-playtest-4d` folder, next to `dropshippers.exe`.
   3. Double-click **Play Dropshippers.cmd**.
 
   You don't need to change any Windows security settings for this.
@@ -95,7 +93,7 @@ Keyboard and mouse, or a gamepad. Whichever you touched last is the one that aim
 | mouse | right stick | aim. On a gamepad, with the right stick at rest you face the way you walk |
 | left mouse (hold) | RT | fire. Your gun reloads by itself; while you carry a parcel you fire a sidearm |
 | right mouse: hold to aim, let go to throw | LT: hold and let go | throw. Empty-handed it's a grenade, and the ring shows where it will hit. Carrying, it's the parcel: a teammate where you aim catches it |
-| G | LB | throw a grenade at once, where you aim |
+| G | LB | quick throw with your cargo or a grenade if your hands are free |
 | Space | B | dash: a quick hop out of trouble |
 | hold E | A | the job in front of you: take a parcel off the Hauler's bed, hand it over at a customer's door, pick up a dropped parcel, revive a teammate, repair the Hauler, pull a lever at a fork, put out a fire. At the cab: floor it (faster for a while, but the engine heats up) or call the dropship on the radio |
 | Q | RB | your class's ability |
@@ -116,9 +114,10 @@ F2 to F7 are test keys (cheats and a debug look). Please leave them alone so you
    it, and it slows down if most of you wander off.
 2. **The road.** The swarm comes and goes: quiet stretches, a build-up, then a horde from one side, announced on the
    radio. At a fork, pull a lever to choose the road, or the Hauler takes the main one.
-3. **Customers.** At each stop the Hauler parks at the curb. Take the parcels off the bed, carry them to the door and
-   hand them over (hold E in the door zone). When the last one is in, the customer signs for a few seconds while
-   someone stands in the door. The swarm knows you've stopped. One stop on the way is optional: more pay, more heat.
+3. **Customers.** At a doorstep, carry parcels from the bed and hold E in the door zone. Stay for the signature.
+   At a rail yard, fit the power cell from the wrecked cart into the socket. Load the working cart and choose
+   **Safe** or **Express**. Clear enemies off the line until the cart reaches the dock.
+
 4. **The special parcel.** One parcel on each contract is alive, worth a lot, and doesn't like being woken.
 5. **The extraction.** At the turn-off, call the dropship on the cab radio. Then drive to the pad and hold it through
    the biggest wave of the run, keep the winch hooked on, and be inside the ring at lift-off. Whoever isn't gets left
@@ -135,9 +134,9 @@ dropped or stolen), tips for good work, and costs for claims, breakdowns and lat
 star review. At some stops everyone picks a perk for the rest of the contract; you have a few seconds, so pick
 quickly.
 
-Your pay goes into a wallet that's kept between contracts. On the PLAY page, **CONTRACT** chooses one of three offers.
-Each has its own road and maybe a twist, and the board shows what each one pays. You get a new board after every
-contract.
+The whole payout goes into one company account on the host's PC. Anyone can spend it in the **GARAGE**.
+Check the recipient and remaining balance before confirming a purchase. Keep the same host to keep your upgrades.
+After payday, the host chooses **NEXT CONTRACT** to take everyone back into orbit or **PLAY AGAIN** to retry.
 
 ## The crew
 
@@ -148,14 +147,12 @@ each take a different class, never the host's.
 
 ## Playing together
 
-Up to five players, on the same network or over the internet. Everyone needs this same build: playtests 1 and 2 can't
-join it.
+Up to five people can play together. Everyone should use Playtest 4D.
 
-- **The host** picks **PLAY**, sets **CLASS**, **CONTRACT** and **BOTS**, then **HOST**. The match starts at once, so
-  the others join right away (they can also join later). Bots don't give up their seat when someone joins, so set BOTS
-  to the seats nobody will take: no bots if five people play. The first time, Windows asks whether to allow public and
-  private networks to access DROPSHIPPERS: click **Allow** (on Windows 10: **Allow access**, with private networks
-  ticked). Until someone does, Windows keeps everyone else out, over Tailscale too.
+- **The host** chooses **PLAY**, sets **CLASS** and **BOTS**, then selects **HOST**. Leave an open seat for
+  each friend. With three people and a full crew, pick two bots. Wait in orbit for friends to join before
+  choosing **DROP IN**.
+
 - **Same network (LAN):** the host finds their address with `ipconfig` (the "IPv4 Address", something like
   `192.168.1.23`). Everyone else picks **PLAY**, then **JOIN**, types that address under "THE HOST'S ADDRESS" and
   presses Enter or **CONNECT**.
@@ -200,13 +197,14 @@ Play a few contracts: alone with bots, and with friends if you can. After each o
 7. **The controls**, keyboard or gamepad: dash, throw, ping, your ability and the call-in. Anything awkward?
 8. **Friendly fire.** Grenades hurt the crew. Did that cause funny moments or just annoying ones?
 9. **The bots.** Did they help, or get in your way?
-10. **Payday and the board.** Did the stars and the pay match how the contract went?
+10. **Payday and the Garage.** What did you buy first? Did you feel the difference on the next job?
 11. **Performance.** Your graphics card and processor, the preset you used, and whether it ran smoothly (F1 shows the
     frames per second), especially in the biggest hordes.
 12. **Anything confusing:** something you didn't understand, couldn't find, or found out too late.
 
 ## Known issues
 
+- In a crowd, the reticle can partly cover the swarm heat label. The value stays visible.
 - A contract that goes well lasts 9 to 10 minutes, a little shorter than we're aiming for.
 - Bots don't open wrecks by the road. They leave those to people.
 - The very first start can show a black screen for up to a minute after the studio intro. Later starts reach the
