@@ -20,7 +20,9 @@ A top-down co-op shooter for 1–5 players. Escort the truck through a swarm, ge
 
 ## Which parcel do you keep?
 
-The first customer wants **two of three**. Walk along the truck to see what you can take. Press **E** or controller **A** to pick it up. Press again at the truck to put a wrong pick back. The Heavy can take a second parcel first.
+[Watch two stops in 36 seconds](https://denisulmer.github.io/dropshippers-playtest/#game) · Silent gameplay with optional English captions.
+
+The first customer wants **two of three**. Walk along the truck to see what you can take. Hold **E** or controller **A** to pick it up. Release and hold again at the truck to put a wrong pick back. The Heavy can take a second parcel first.
 
 | Leave this on the truck | What you get |
 |---|---|
@@ -86,7 +88,7 @@ The host keeps the company's funds, gear and truck parts.
 | Move and aim | WASD and mouse | Left and right sticks |
 | Fire and reload | Left button and R | RT and X |
 | Use, buy, revive or repair | Hold E | Hold A |
-| Pick a parcel or put it back on the truck in One for Us | Press E | Press A |
+| Pick a parcel or put it back on the truck in One for Us | Hold E | Hold A |
 | Throw a parcel or a grenade | Hold right button, let go | Hold LT, let go |
 | Quick throw or grenade | G | LB |
 | Dash | Space | B |

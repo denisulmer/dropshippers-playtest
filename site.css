@@ -190,14 +190,54 @@ h1, h1 span { text-shadow: 0 .02em var(--depth), 0 .04em var(--depth), 0 .06em #
   grid-template-columns: 1.1fr 1fr;
   gap: 5%;
 }
-.intro { align-items: center; margin-bottom: clamp(1.75rem, 3vw, 3.5rem); }
+.intro {
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: center;
+  margin-bottom: clamp(1.75rem, 3vw, 3.5rem);
+}
+.issue {
+  display: block;
+  margin-bottom: .6em;
+  color: var(--gold);
+  font: 500 .9rem/1.2 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+.dispatch p { margin-top: .8em; }
+.run { margin: 0; min-width: 0; }
+.run video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  background: black;
+}
+.run figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .3em 1em;
+  margin-top: .55em;
+  font: 500 .86rem/1.4 var(--mono);
+  color: var(--muted);
+}
+.run figcaption strong { font: 700 1.15rem/1.1 var(--condensed); }
+.transcript {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 h2 {
   font: 400 clamp(2rem, 3.5vw, 3.9rem)/1.08 var(--display);
   letter-spacing: -.025em;
   text-transform: uppercase;
 }
 h2 span { color: var(--gold); white-space: nowrap; }
-.intro p { text-wrap: balance; }
+.dispatch p { text-wrap: pretty; }
 .intro p, details p {
   color: var(--muted);
   font-size: clamp(1.075rem, 1.4vw, 1.4rem);
@@ -306,7 +346,7 @@ dialog button {
   background: none;
   border: 0;
 }
-dialog img, video {
+dialog img, dialog video {
   width: 100%;
   aspect-ratio: 16/9;
   object-fit: contain;
@@ -328,7 +368,7 @@ dialog img, video {
   .actions { gap: .75rem; }
   .actions a { font-size: 1.05rem; padding-inline: 1em; }
   .intro, .guide { gap: 4%; }
-  .intro { grid-template-columns: 1fr; gap: .8rem; }
+  .intro { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
   .intro p { max-width: 44rem; }
   .guide { grid-template-columns: 1fr 1.3fr; }
   .guide img { aspect-ratio: .95; object-position: 45% center; }
