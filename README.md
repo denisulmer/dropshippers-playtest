@@ -1,37 +1,49 @@
-# DROPSHIPPERS · Playtest 6 · After Dark
+# DROPSHIPPERS · Playtest 7 · Special Delivery
 
 **The galaxy's most dangerous side hustle.**
 
-![Night on The Last Mile: fire, swarm and a truck full of parcels](media/pt6-night-fight.jpg)
+![The Heavy waits at the first button as the Thawed pour across the road in Cold Storage](media/pt7-cold-storage.jpg)
 
 A top-down co-op shooter for 1 to 5 players. Walk a very large truck through a swarm, get the parcels signed for and make it back to the dropship. Bring friends, or fill the seats with bots.
 
-**[Download Playtest 6 for Windows x64](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.6.11-playtest.6/dropshippers-playtest-6.zip)** (502 MB)
+**[Download Playtest 7 for Windows x64](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.7.0-playtest.7/dropshippers-playtest-7.zip)** (647 MB)
 
 1. Extract the whole ZIP into its own folder.
 2. Open **Play Dropshippers.cmd**. It starts the game with the official Godot 4.8 program, which is in the folder.
 3. The very first start takes longer. It says GETTING THE TRUCK READY for a while, and the Garage may stutter a little that one time.
 
-**Everyone in the crew needs this same build:** the corner of the title says BUILD 0.6.11. It does not play together with earlier playtests.
+**Everyone in the crew needs BUILD 0.7.0.** Check the corner of the title screen before joining.
 
-Playtest 6 starts a fresh company. Your Playtest 5 company stays where it was.
+Your Playtest 6 company and settings carry over. Use the same host to keep your crew's progress.
 
-[Release notes and checksum](https://github.com/denisulmer/dropshippers-playtest/releases/tag/v0.6.11-playtest.6) · [Earlier builds](https://github.com/denisulmer/dropshippers-playtest/releases)
+[Release notes and checksum](https://github.com/denisulmer/dropshippers-playtest/releases/tag/v0.7.0-playtest.7) · [Earlier builds](https://github.com/denisulmer/dropshippers-playtest/releases)
 
-## What is new since Playtest 5
+## What's new since Playtest 6
 
-- **Six worlds.** High Winds, where you hide from the gusts. Dead Letter Hall, where the sorting belt fights for you. Sea Freight, a drained seabed where two of you sweep the swarm up in a net.
-- **A company that climbs.** New guns on the gun wall, Marks that upgrade them, work clothes that take a hit for you and a bigger hull for the truck. RECKLESS, RIDICULOUS and RESIGNATION jobs pay what they cost you.
-- **Parcels with opinions.** Wet Paint, Hot Lasagne, This Side Up, Soft Serve, a Wake-Up Call and a parcel on wheels. Some of them help, if you let them.
-- **One job board** in the Garage. Everybody votes.
-- **After dark.** Fire lights the world and leaves it scorched, blasts climb the rocks, and the night got its own light in every world it visits.
-- **New danger signs to try.** SETTINGS, GAMEPLAY, SIGN STYLE, CRACKS: attacks crack the ground open instead of drawing red glass. Tell us which one you dodge better with.
+Try **World - Hot Drop (night).cmd**. You're the Courier, three bots have your back and your parcel is melting. Leap over the flames with **F**, or bring the parcel back to the truck to refreeze it while there's still ice.
 
-| ![Cold Storage at night](media/pt6-cold-storage.jpg) | ![Hot Drop: the bridge over the lava](media/pt6-hot-drop.jpg) |
+- **Handle with Care** is the seventh world. Shoot into a tight group of glass creatures. Flying shards can shatter the rest.
+- Every world has its own enemies, **two bosses and three mini bosses**. The salvage robots in Sea Freight can electrify the water. In Dead Letter Hall, check whether that stray parcel is breathing.
+- Local customers have special requests. Stamp Registered Mail before handing it in. Keep the egg warm in Cold Storage. Refill the Live Catch tank in a tide pool.
+- The **14 World shortcuts** let you reach both boss routes in every world with bots. The **23 Try alone shortcuts** let you practise a delivery or road event. Both sets use practice saves. Close the game and open Play Dropshippers.cmd to return to your company.
+
+| ![A loaded truck between towers of violet crystal](media/pt7-handle-with-care.jpg) | ![The Rifleman faces green aliens in a dust storm](media/pt7-high-winds.jpg) |
 |:---:|:---:|
-| Cold Storage. Nest or around? | Hot Drop. The spaceport is that way |
+| Handle with Care | High Winds |
 
-![SIGN STYLE: CRACKS. The ground breaks open where the attack will land](media/pt6-cracks.jpg)
+## Pick a class
+
+Both buttons work on your first job. You can upgrade them for the crew at the Garage tool bench.
+
+| Class | Q or RB | F or Y |
+|---|---|---|
+| Rifleman | Stamp enemies and turn them back into the swarm | Call in Air Mail along a friend's path |
+| Heavy | Charge a lane through the crowd | Open a corridor between walls of fire |
+| Engineer | Put up a barrier your crew can walk through | Draw the swarm away with a detour sign |
+| Courier | Fetch a parcel on the line or pull yourself across a gap | Leap with a parcel and leave a decoy behind |
+| Medic | Share a coffee so both of you can carry and fire | Revive friends and keep them standing nearby |
+
+![The Courier follows the headlights between lava and hot vents in Hot Drop at night](media/pt7-hot-drop.jpg)
 
 ## Trailer
 
@@ -43,11 +55,11 @@ The company film from Playtest 5: **[watch it](https://github.com/denisulmer/dro
 
 **Alone** · **PLAY**, then **JUST ME**. The same page has your class and the number of bots.
 
-**Host** · **PLAY**, then **HOST FRIENDS**. In a game that runs already: Esc or Start, **LET FRIENDS IN**. The first time, Windows asks whether the Godot program may use the network: choose **Allow**, or nobody can join.
+**Host** · Choose **PLAY**, then **HOST FRIENDS**. To invite friends during a game, press Esc or Start and choose **LET FRIENDS IN**. If Windows asks, let the game accept connections on the private network you're playing on.
 
-**Join** · **PLAY**, then **JOIN A FRIEND**, and enter the host's address. The host reads it in the pause menu, at FRIENDS TYPE. You need the same network, or a shared Tailscale network. The port is UDP 24500. Steam invites are not in this build.
+**Join** · Choose **PLAY**, then **JOIN A FRIEND**. Enter the address under FRIENDS TYPE in the host's pause menu. Use the same local network or a shared Tailscale network. Direct connections use UDP port 24500. This build doesn't support Steam invites.
 
-The company's funds, gear and truck parts are kept by the host. The same host next time means the same company.
+The host keeps the company's funds, gear and truck parts.
 
 ## Controls
 
@@ -57,14 +69,15 @@ The company's funds, gear and truck parts are kept by the host. The same host ne
 | Fire and reload | Left button and R | RT and X |
 | Do what the screen shows: use, buy, revive, repair | Hold E | Hold A |
 | Throw a parcel or a grenade | Hold right button, let go | Hold LT, let go |
-| Quick grenade | G | LB |
+| Quick throw or grenade | G | LB |
 | Dash | Space | B |
-| Your two abilities | Q and F | RB and Y |
+| On the road, use your two abilities | Q and F | RB and Y |
+| In the Garage, open the job board and vote | Tab and Enter | Y and A |
 | Pick a card when a customer has signed | 1, 2, 3 or click | D-pad left, down, right |
 | Ping | V | D-pad up |
 | Menu | Esc | Start |
 
-The job waits while the menu is open if you are alone. With friends it does not.
+Opening the menu pauses a solo game. In co-op, the job keeps going.
 
 ## Good to know
 
@@ -76,9 +89,11 @@ The job waits while the menu is open if you are alone. With friends it does not.
 
 ## After your shift
 
-[Tell us how it went or report a bug](https://github.com/denisulmer/dropshippers-playtest/issues). A few lines are enough:
+[Tell us how it went or report a bug](https://github.com/denisulmer/dropshippers-playtest/issues). A few lines are enough.
 
-- When did you not know what to do or where to go?
+- Did you use a class ability to get a friend or a parcel out of trouble?
+- Was it clear which enemies were still alive?
+- When did you lose track of what to do or where to go?
 - What killed you, and did you see it coming?
 - Which job did you pick, and why that one?
 - What did you buy first, and did you notice it in the next job?
