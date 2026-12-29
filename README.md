@@ -32,7 +32,9 @@ The first customer wants **two of three**. Walk along the truck to see what you 
 
 A friend can catch a pass. If a throw lands in the street, the tool goes off there. A parcel below 60% condition breaks. Lose one and you owe the other two. Stand on the doorstep to sign when both parcels are in.
 
-**Two signatures and a ride home win the job.** Miss a signature and the side road gives you another chance. Escape short and the same job will be waiting. After a win, your most recently earned tool still on the rack rides on the roof of the next truck. If you have the Spare Driver, he can get one of you back on your feet after everyone goes down.
+**Two signatures and a ride home win the job.** Miss a signature and the side road gives you another chance. Escape short and the same job will be waiting.
+
+Your first win opens two jobs. Try Cold Storage on Routine or return to The Last Mile on Risky, where two rivers of bugs cross the road. The last tool you earned that’s still on the rack rides on the roof of either truck. If you have the Spare Driver, he can get one of you back on your feet after everyone goes down.
 
 - **Play One for Us.cmd** continues the new company. **Replay One for Us.cmd** gives you a second one to try a different opening.
 - **Play the Choir.cmd** starts a separate job. Keep the piano for the boss or take the side road and deliver it for a ticket machine. **Replay the Choir.cmd** keeps a second save for that job too.
