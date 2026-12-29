@@ -1,24 +1,42 @@
-# DROPSHIPPERS · Playtest 7 · Special Delivery
+# DROPSHIPPERS · Playtest 8 · One for Us
 
 **The galaxy's most dangerous side hustle.**
 
 ![The Heavy waits at the first button as the Thawed pour across the road in Cold Storage](media/pt7-cold-storage.jpg)
 
-A top-down co-op shooter for 1 to 5 players. Walk a very large truck through a swarm, get the parcels signed for and make it back to the dropship. Bring friends, or fill the seats with bots.
+A top-down co-op shooter for 1–5 players. Escort the truck through a swarm, get the parcels signed for and make the last dropship. Bring friends or fill the seats with bots.
 
-**[Download Playtest 7 for Windows x64](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.7.0-playtest.7/dropshippers-playtest-7.zip)** (647 MB)
+**[Download Playtest 8 for Windows x64](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.8.0-playtest.8/dropshippers-playtest-8.zip)** (647 MB)
 
 1. Extract the whole ZIP into its own folder.
-2. Open **Play Dropshippers.cmd**. It starts the game with the official Godot 4.8 program, which is in the folder.
-3. The very first start takes longer. It says GETTING THE TRUCK READY for a while, and the Garage may stutter a little that one time.
+2. Open **Play One for Us.cmd**. The official Godot 4.8 player comes in the folder.
+3. Choose **PLAY** and **JUST ME** or **HOST FRIENDS**. The first launch can spend a while on GETTING THE TRUCK READY.
 
-**Everyone in the crew needs BUILD 0.7.0.** Check the corner of the title screen before joining.
+**Everyone needs BUILD 0.8.0 and the same shortcut.** Check the corner of the title screen before joining. Join in the Garage before the truck leaves.
 
-Your Playtest 6 company and settings carry over. Use the same host to keep your crew's progress.
+**Returning crews** can open **Play Dropshippers.cmd** to continue a Playtest 6 or 7 company. The new jobs keep their own progress and settings.
 
-[Release notes and checksum](https://github.com/denisulmer/dropshippers-playtest/releases/tag/v0.7.0-playtest.7) · [Earlier builds](https://github.com/denisulmer/dropshippers-playtest/releases)
+[Release notes and checksum](https://github.com/denisulmer/dropshippers-playtest/releases/tag/v0.8.0-playtest.8) · [Earlier builds](https://github.com/denisulmer/dropshippers-playtest/releases)
 
-## What's new since Playtest 6
+## Which parcel do you keep?
+
+The first customer wants **two of three**. Walk along the truck to see what you can take. Press **E** or controller **A** to pick it up. Press again at the truck to put a wrong pick back. The Heavy can take a second parcel first.
+
+| Leave this on the truck | What you get |
+|---|---|
+| The Temp | A sentry that guards the next load. Keep Espresso at the next door to give it a second shift. |
+| The Piano | One shot at dropping a piano on the boss. Warn your friends first. |
+| Take a Number | A ticket machine that makes the swarm line up while a friend calls the ship. |
+
+A friend can catch a pass. If a throw lands in the street, the tool goes off there. A parcel below 60% condition breaks. Lose one and you owe the other two. Stand on the doorstep to sign when both parcels are in.
+
+**Two signatures and a ride home win the job.** Miss a signature and the side road gives you another chance. Escape short and the same job will be waiting. After a win, your most recently earned tool still on the rack rides on the roof of the next truck. If you have the Spare Driver, he can get one of you back on your feet after everyone goes down.
+
+- **Play One for Us.cmd** continues the new company. **Replay One for Us.cmd** gives you a second one to try a different opening.
+- **Play the Choir.cmd** starts a separate job. Keep the piano for the boss or take the side road and deliver it for a ticket machine. **Replay the Choir.cmd** keeps a second save for that job too.
+- **Play Dropshippers.cmd** opens the regular game. Start here for First Day, seven worlds and your old crew.
+
+## Seven worlds
 
 Try **World - Hot Drop (night).cmd**. You're the Courier, three bots have your back and your parcel is melting. Leap over the flames with **F**, or bring the parcel back to the truck to refreeze it while there's still ice.
 
@@ -49,7 +67,7 @@ Both buttons work on your first job. You can upgrade them for the crew at the Ga
 
 [![The company film. Click for the full video with sound.](media/trailer-preview.webp)](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.5.1-playtest.5/dropshippers-trailer-1080p.mp4)
 
-The company film from Playtest 5: **[watch it](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.5.1-playtest.5/dropshippers-trailer-1080p.mp4)** (74 seconds, with sound).
+**[Watch the company film from Playtest 5](https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.5.1-playtest.5/dropshippers-trailer-1080p.mp4)** (74 seconds, with sound).
 
 ## Get the crew together
 
@@ -67,13 +85,13 @@ The host keeps the company's funds, gear and truck parts.
 |---|---|---|
 | Move and aim | WASD and mouse | Left and right sticks |
 | Fire and reload | Left button and R | RT and X |
-| Do what the screen shows: use, buy, revive, repair | Hold E | Hold A |
+| Use, buy, revive or repair | Hold E | Hold A |
+| Pick a parcel or put it back on the truck in One for Us | Press E | Press A |
 | Throw a parcel or a grenade | Hold right button, let go | Hold LT, let go |
 | Quick throw or grenade | G | LB |
 | Dash | Space | B |
 | On the road, use your two abilities | Q and F | RB and Y |
 | In the Garage, open the job board and vote | Tab and Enter | Y and A |
-| Pick a card when a customer has signed | 1, 2, 3 or click | D-pad left, down, right |
 | Ping | V | D-pad up |
 | Menu | Esc | Start |
 
@@ -82,20 +100,20 @@ Opening the menu pauses a solo game. In co-op, the job keeps going.
 ## Good to know
 
 - Stay near the truck. It only drives while somebody of the crew is beside it.
-- Something gnaws on the truck? It is eating your pay. Shoot it off.
+- Shoot the bugs riding on your truck. They can eat the tool you meant to keep.
 - Lost a parcel? Its name and price stand over it, or at the edge of the screen.
 - Slow computer? SETTINGS, GRAPHICS, MEDIUM or LOW. Too dark at night? SETTINGS, GAMEPLAY, NIGHT BRIGHTNESS.
-- To start over, close the game and rename `%LOCALAPPDATA%\Dropshippers Day Shift`. Give it the old name to go back.
+- To start over, close the game and rename the company folder under `%LOCALAPPDATA%`. The regular game uses `Dropshippers Day Shift`. The new jobs use `Dropshippers One for Us` and `Dropshippers Choir`. The Replay folders end in `Replay`. Restore the old name to go back.
 
 ## After your shift
 
 [Tell us how it went or report a bug](https://github.com/denisulmer/dropshippers-playtest/issues). A few lines are enough.
 
-- Did you use a class ability to get a friend or a parcel out of trouble?
-- Was it clear which enemies were still alive?
+- What did you ask your friend to leave on the truck? Did you change your mind?
+- Did a catch or a bad throw change your plan?
 - When did you lose track of what to do or where to go?
 - What killed you, and did you see it coming?
-- Which job did you pick, and why that one?
+- Did you choose another job? Did you use the tool on the roof?
 - What did you buy first, and did you notice it in the next job?
 - What made you want one more job, or want to stop?
 
