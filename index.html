@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dropshippers — Playtest 8 · One for Us</title>
-  <meta name="description" content="Deliver two. Keep one. Fight a swarm with the parcel you saved in Dropshippers, a top-down co-op shooter for 1–5 players. Playtest 8 is free on Windows.">
+  <title>Dropshippers — Playtest 9 · Split Shift</title>
+  <meta name="description" content="Two valves, one on each bank of a lava river. Who stays with the truck? Dropshippers is a top-down co-op shooter for 1–5 players. Playtest 9 is free on Windows.">
   <meta name="theme-color" content="#0b1019">
   <link rel="canonical" href="https://denisulmer.github.io/dropshippers-playtest/">
   <meta property="og:url" content="https://denisulmer.github.io/dropshippers-playtest/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Dropshippers — Playtest 8 · One for Us">
-  <meta property="og:description" content="Three parcels, two deliveries. Save the sentry or drop a piano on the boss. Playtest 8 is free for 1–5 players on Windows.">
+  <meta property="og:title" content="Dropshippers — Playtest 9 · Split Shift">
+  <meta property="og:description" content="Two valves, one on each bank of a lava river. Who stays with the truck? Playtest 9 is free for 1–5 players on Windows.">
   <meta property="og:image" content="https://denisulmer.github.io/dropshippers-playtest/media/pt5-front-door.jpg">
   <meta property="og:image:alt" content="A grinning Dropshippers driver at your door with a parcel">
   <meta name="twitter:card" content="summary_large_image">
@@ -19,7 +19,7 @@
   <script defer src="site.js"></script>
 </head>
 <body id="top">
-  <a class="skip" href="#playtest">Skip to playtest</a>
+  <a class="skip" href="#main">Skip to main content</a>
   <header class="masthead wrap">
     <a class="studio" href="#top" aria-label="Moustache O’Clock Studios — Back to top">
       <img src="icon.svg" width="70" height="40" alt="">
@@ -34,7 +34,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main" tabindex="-1">
     <section class="hero" id="playtest" aria-labelledby="title">
       <div class="art">
         <img src="media/pt5-front-door.jpg" width="1920" height="1080" fetchpriority="high"
@@ -45,18 +45,18 @@
         <h1 id="title">Drop<span>shippers</span></h1>
         <p class="tagline">The galaxy’s most dangerous side hustle.</p>
         <div class="actions">
-          <a class="download" href="https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.8.0-playtest.8/dropshippers-playtest-8.zip">
+          <a class="download" href="https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.9.6-playtest.9/dropshippers-playtest-9.zip">
             <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>
-            Download Playtest 8
+            Download Playtest 9
           </a>
-          <a class="watch" href="https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.5.1-playtest.5/dropshippers-trailer-1080p.mp4">
+          <a class="watch" href="#crossing">
             <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5"/><path d="M10 7.5 17 12l-7 4.5z"/></svg>
-            Watch trailer
+            Watch the crossing
           </a>
         </div>
         <p class="build">
           <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M0 0h7.4v7.4H0zm8.6 0H16v7.4H8.6zM0 8.6h7.4V16H0zm8.6 0H16V16H8.6z"/></svg>
-          Free for Windows x64 <span>647 MB</span> v0.8.0
+          Free for Windows x64 <span>644 MB</span> v0.9.6
         </p>
       </div>
     </section>
@@ -64,77 +64,106 @@
     <section class="worlds wrap" id="game" aria-labelledby="worlds-heading">
       <div class="intro">
         <div class="dispatch">
-          <span class="issue">Playtest 8</span>
-          <h2 id="worlds-heading">One for <span>us.</span></h2>
-          <p>Three parcels on the truck. The customer wants two. Save a piano for the boss, make the swarm take a number, or leave the sentry on the truck.</p>
-          <p>Our crew kept the sentry. It fired all 300 rounds. At the next stop they kept the espresso machine. Another 300 rounds.</p>
-          <p>Open <strong>Play One for Us.cmd</strong> to try it.</p>
+          <span class="issue">Playtest 9</span>
+          <h2 id="worlds-heading">Split <span>shift.</span></h2>
+          <p>Lava cuts the road in Hot Drop. One valve is beside the truck. The other is across a narrow footbridge.</p>
+          <p>Send a friend over while you cover the truck, or cross together. Open both valves and the lava hardens long enough to drive across.</p>
+          <p>On your own? Each valve stays open, so you can do one and then the other.</p>
         </div>
-        <figure class="run">
-          <video width="1280" height="720" controls playsinline preload="none" aria-labelledby="run-title" aria-describedby="run-description"
-            poster="media/pt8-the-temp.jpg" src="media/pt8-one-for-us.mp4">
-            <track kind="captions" label="English play by play" srclang="en" src="media/pt8-one-for-us-en.vtt">
-            <a href="media/pt8-one-for-us.mp4">Watch both deliveries</a>
+        <figure class="run" id="crossing">
+          <video id="crossing-video" width="1280" height="720" controls playsinline preload="none"
+            aria-labelledby="run-title" aria-describedby="run-description"
+            poster="media/pt9-cross.jpg" src="media/pt9-cross.mp4">
+            <track kind="captions" label="English play by play" srclang="en" src="media/pt9-cross-en.vtt">
+            <a href="media/pt9-cross.mp4">Watch the crossing</a>
           </video>
+          <div class="cameras" role="group" aria-label="Choose a player’s view">
+            <a href="media/pt9-cross.mp4" aria-current="true" data-poster="media/pt9-cross.jpg" data-captions="media/pt9-cross-en.vtt">Over the bridge</a>
+            <a href="media/pt9-stay.mp4" data-poster="media/pt9-stay.jpg" data-captions="media/pt9-stay-en.vtt">With the truck</a>
+          </div>
           <figcaption>
-            <strong id="run-title">Two stops, one sentry</strong>
-            <span>36 sec · Bots · No audio</span>
+            <strong id="run-title">Same crossing, two players</strong>
+            <span>18 sec · Two scripted runs · Silent</span>
           </figcaption>
-          <p class="transcript" id="run-description">The Courier takes the piano, catches the ticket machine from the Medic and gets the first signature. The Temp stays aboard. At the second door the crew hands over the Spare Driver and Bubble Wrap. Espresso stays on the truck to give the Temp a second shift.</p>
+          <p class="transcript" id="run-description">Switch views to follow either courier through the same Hot Drop crossing. One courier takes the footbridge to the valve on the far bank. The other opens the valve beside the truck. The lava hardens and the truck drives across.</p>
         </figure>
       </div>
       <div class="shots">
-        <a href="media/pt7-handle-with-care.jpg">
-          <img loading="lazy" src="media/pt7-handle-with-care.jpg" width="1920" height="1080" alt="A loaded truck heads for the airlock beside towers of violet crystal.">
-          <span>Handle with Care</span>
-        </a>
-        <a href="media/pt7-cold-storage.jpg">
-          <img loading="lazy" src="media/pt7-cold-storage.jpg" width="1920" height="1080" alt="The Heavy guards a button while a swarm with bright eyes crosses the snow.">
-          <span>Cold Storage</span>
-        </a>
-        <a href="media/pt7-high-winds.jpg">
-          <img loading="lazy" src="media/pt7-high-winds.jpg" width="1920" height="1080" alt="Green aliens cross the salt flats towards a truck in a gust of orange dust.">
-          <span>High Winds</span>
-        </a>
+        <div>
+          <a href="media/pt9-ticket.png">
+            <img loading="lazy" src="media/pt9-ticket.png" width="1280" height="720" alt="The details of a delivery job on the Galaxy Map.">
+            <span>Pick a planet</span>
+          </a>
+          <p>Check the cargo, pay and risks on the new Galaxy Map before the crew votes.</p>
+        </div>
+        <div>
+          <a href="media/pt9-nest.jpg">
+            <img loading="lazy" src="media/pt9-nest.jpg" width="1280" height="720" alt="The crew fights at a guarded nest beside the road in Hot Drop.">
+            <span>Raid a nest</span>
+          </a>
+          <p>Every truck part has a guard. Beat it, get the part home and fit it in the Workshop to reach another planet.</p>
+        </div>
+        <div>
+          <a href="media/pt9-handbook.png">
+            <img loading="lazy" src="media/pt9-handbook.png" width="1280" height="720" alt="The Crew Handbook plays the film about Registered Mail.">
+            <span>Know your parcel</span>
+          </a>
+          <p>Short films show a courier get it wrong, then get it right. Registered Mail has one for going alone and one for a friend.</p>
+        </div>
       </div>
     </section>
 
     <section class="guide wrap" id="guide" aria-labelledby="guide-heading">
-      <img loading="lazy" src="media/pt7-hot-drop.jpg" alt="The Courier follows a loaded truck between lava and hot vents at night.">
+      <img loading="lazy" src="media/pt9-garage.png" width="1280" height="720" alt="The whole Garage from above, where the crew gets ready around the truck.">
       <div>
         <h2 id="guide-heading">Start your <span>shift.</span></h2>
         <details open>
-          <summary>Install the playtest</summary>
-          <p>Extract the whole ZIP into its own folder. Open <strong>Play One for Us.cmd</strong> for the new job. The official Godot 4.8 player is included. Give the truck a minute to get ready the first time.</p>
-          <p>Open <strong>Play Dropshippers.cmd</strong> to continue your regular company from Playtest 6 or 7. One for Us has its own save.</p>
+          <summary>Install and play</summary>
+          <p>Extract the whole ZIP into a new folder. Open <strong>Play Dropshippers.cmd</strong> and keep the Game folder beside it. The first start can take a while.</p>
+          <p>Choose <strong>Play → Just Me</strong> to start your company, with bots if you like. Your regular company from an earlier playtest carries on.</p>
+          <p>Want to try a job first? <strong>Quick Run</strong> is a two-stop practice run. For the lava crossing, choose <strong>Play → Practice Job</strong> and pick Hot Drop. Practice is solo with your chosen bots, and no pay or parts carry over.</p>
         </details>
         <details>
-          <summary>Deliver two, keep one</summary>
-          <p>At the truck, hold <strong>E</strong> or controller <strong>A</strong> to take a parcel. Release and hold again at the truck to put it back. Get two to the door and stand on the step to sign. A friend can catch your throw. Miss and the tool goes off in the street. Below 60% condition a parcel breaks.</p>
-          <p>At the second stop, keep Espresso to reload the sentry or save the Spare Driver. He can get you back up when the whole crew goes down.</p>
-          <p>Get two signatures and catch the last ship. Miss a stop and the side road is your last chance. Come home short and the job stays on the board.</p>
-          <p>Your first win opens two jobs. Try Cold Storage on Routine or return to The Last Mile on Risky, where two rivers of bugs cross the road. The last tool you earned that’s still on the rack rides on either truck.</p>
-          <p>Want a different deal? Open <strong>Play the Choir.cmd</strong>. At the last fork, keep a piano to drop on the boss or deliver it for a ticket machine.</p>
+          <summary>Play with friends</summary>
+          <p>Everyone needs <strong>version 0.9.6</strong> and the same local network or a shared Tailscale network. Up to five can play.</p>
+          <p><strong>To host,</strong> choose <strong>Play → Host Friends</strong>. Press Esc or Start and share the address under <strong>Friends Type</strong> with your crew. If Windows asks, let the game accept connections on your private network. The host needs UDP port 24500.</p>
+          <p><strong>To join,</strong> choose <strong>Play → Join a Friend</strong> and enter that address. Meet in the Garage and start First Day together. After that, look for a Hot Drop job on the Galaxy Map to split the crossing.</p>
+          <p>Pay and parts go to the host’s company. Have the same person host next time to carry on.</p>
         </details>
         <details>
-          <summary>Play solo or with bots</summary>
-          <p>Choose <strong>Play → Just Me</strong>. Pick a class and how many bots to bring. Open the job board with <strong>Tab</strong> or controller <strong>Y</strong> in the Garage. Vote, then get on the truck.</p>
+          <summary>Make your first delivery</summary>
+          <p>Stay near the truck to keep it moving. At a customer, take the right parcel from the truck and bring it to the door. Stand on the doorstep to sign. Then catch the ship together.</p>
+          <p>A plain box with an intact seal gives you a choice. Carry it in to heal the crew and make everyone move and shoot faster. Or aim at the door and let go when the ring turns green to blast the crowd and deliver at once.</p>
+          <p>On First Day, toss Registered Mail to a friend for a catch, or take it to the stamp plate while they stand on the doorstep. If you’re the only human courier on your feet, use the plate on your own. On later jobs, the plate works without a witness.</p>
         </details>
         <details>
-          <summary>Try a world right away</summary>
-          <p>Open <strong>World - Hot Drop (night).cmd</strong>. You’re the Courier with three bots and a parcel that melts. Press <strong>F</strong> to leap over the flames. Get back to the truck before the ice runs out to refreeze it.</p>
-          <p>Each of the seven worlds has its own enemies, two bosses and three mini bosses. The World and Try alone shortcuts use separate practice saves.</p>
+          <summary>Open a new planet</summary>
+          <p>After First Day, open the Galaxy Map in the Garage. <strong>Too Dangerous</strong> means the truck needs equipment. Select the planet to see which part is missing and where to find it.</p>
+          <p>For Cold Storage, find a job on The Last Mile that lists a Power Cell. Pull the lever to turn into the nest, kill the guard and load the part. Finish the job, then fit the Heated Bed in the Workshop for $500.</p>
+          <p>Every cash case you bring home is worth another $200.</p>
         </details>
-        <details>
-          <summary>Host a crew</summary>
-          <p>Choose <strong>Play → Host Friends</strong>. Already playing? Pause with Esc or Start and choose <strong>Let Friends In</strong>. Share the address under <strong>Friends Type</strong> in the pause menu privately with your crew.</p>
-          <p>If Windows asks about network access, let the game accept connections on the private network you’re playing on.</p>
-          <p>The host keeps the company’s funds, gear and truck parts. Have the same person host next time to pick up where you left off.</p>
-        </details>
-        <details>
-          <summary>Join a friend</summary>
-          <p>Everyone needs <strong>Build 0.8.0</strong> on the title screen, the same shortcut and the same local network or a shared Tailscale network. This build doesn’t support Steam invites.</p>
-          <p>While the host is in the Garage, choose <strong>Play → Join a Friend</strong> and enter the address from the host’s pause menu. The game uses UDP port 24500.</p>
+        <details id="controls">
+          <summary>Controls</summary>
+          <table>
+            <thead>
+              <tr><th scope="col">Action</th><th scope="col">Keyboard and mouse</th><th scope="col">Controller</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Move and aim</th><td>WASD and mouse</td><td>Sticks</td></tr>
+              <tr><th scope="row">Fire</th><td>Left click</td><td>RT</td></tr>
+              <tr><th scope="row">Reload</th><td>R</td><td>X</td></tr>
+              <tr><th scope="row">Pick up, sign or open a valve</th><td>Hold E</td><td>Hold A</td></tr>
+              <tr><th scope="row">Aim a throw, then let go</th><td>Hold right click</td><td>Hold LT</td></tr>
+              <tr><th scope="row">Quick throw</th><td>G</td><td>LB</td></tr>
+              <tr><th scope="row">Dash</th><td>Space</td><td>B</td></tr>
+              <tr><th scope="row">Class abilities</th><td>Q and F</td><td>RB and Y</td></tr>
+              <tr><th scope="row">Ping</th><td>V</td><td>D-pad up</td></tr>
+              <tr><th scope="row">Galaxy Map in the Garage</th><td>Tab</td><td>Y</td></tr>
+              <tr><th scope="row">Vote for a job</th><td>Enter</td><td>A</td></tr>
+              <tr><th scope="row">Workshop in the Garage</th><td>R</td><td>X</td></tr>
+              <tr><th scope="row">Crew Handbook in the Garage</th><td>H</td><td>View</td></tr>
+            </tbody>
+          </table>
         </details>
       </div>
     </section>
@@ -143,36 +172,24 @@
   <footer class="wrap">
     <p>© Moustache O’Clock Studios<br>Published by Knead to Know Publishing</p>
     <nav aria-label="Playtest links">
-      <a href="https://github.com/denisulmer/dropshippers-playtest/releases/tag/v0.8.0-playtest.8">Release notes</a>
-      <a href="https://github.com/denisulmer/dropshippers-playtest#controls">Controls</a>
+      <a href="https://github.com/denisulmer/dropshippers-playtest/releases/tag/v0.9.6-playtest.9">Release notes</a>
+      <a href="#controls">Controls</a>
+      <a href="https://github.com/denisulmer/dropshippers-playtest/releases">Earlier playtests</a>
       <a href="https://github.com/denisulmer/dropshippers-playtest#credits">Credits</a>
       <a href="https://github.com/denisulmer/dropshippers-playtest/issues">Feedback</a>
     </nav>
   </footer>
-
-  <dialog id="trailer" aria-labelledby="film-title">
-    <form method="dialog">
-      <h2 id="film-title">The company film</h2>
-      <button aria-label="Close trailer" autofocus>×</button>
-    </form>
-    <video controls playsinline preload="none" poster="media/pt5-night-road.jpg" data-src="media/dropshippers-trailer-720p.mp4">
-      <track kind="captions" label="English" srclang="en" src="media/trailer-en.vtt">
-    </video>
-    <div class="credits">
-      <a href="https://github.com/denisulmer/dropshippers-playtest/releases/download/v0.5.1-playtest.5/dropshippers-trailer-1080p.mp4">Download 1080p · 57 MB</a>
-      <p>Music edited under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. “It’s Not Over ’Til The Bossa Nova” by <a href="https://www.silvermansound.com">Shane Ivers</a> and “Ready Aim Fire” by <a href="https://incompetech.com">Kevin MacLeod</a>.</p>
-    </div>
-  </dialog>
 
   <dialog id="gallery" aria-labelledby="shot-title">
     <form method="dialog">
       <h2 id="shot-title" aria-live="polite"></h2>
       <button aria-label="Close screenshot" autofocus>×</button>
     </form>
-    <img loading="lazy" src="media/pt5-fire.jpg" alt="">
+    <img loading="lazy" src="media/pt9-nest.jpg" width="1280" height="720" alt="">
     <div class="paging">
       <button type="button" aria-label="Previous screenshot">←</button>
       <span></span>
+      <a href="media/pt9-nest.jpg">Full size</a>
       <button type="button" aria-label="Next screenshot">→</button>
     </div>
   </dialog>

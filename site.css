@@ -56,6 +56,7 @@ img, video, svg { display: block; }
   background: var(--ink);
 }
 .skip:focus { top: 1rem; }
+main:focus { outline: none; }
 
 /* The masthead floats over the sky in the door camera. */
 .masthead, footer, nav, nav a, .studio { display: flex; align-items: center; }
@@ -204,7 +205,7 @@ h1, h1 span { text-shadow: 0 .02em var(--depth), 0 .04em var(--depth), 0 .06em #
   letter-spacing: .12em;
 }
 .dispatch p { margin-top: .8em; }
-.run { margin: 0; min-width: 0; }
+.run { margin: 0; min-width: 0; scroll-margin-top: 1rem; }
 .run video {
   display: block;
   width: 100%;
@@ -212,6 +213,24 @@ h1, h1 span { text-shadow: 0 .02em var(--depth), 0 .04em var(--depth), 0 .06em #
   aspect-ratio: 16/9;
   background: black;
 }
+.cameras { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 2px; }
+.cameras a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: .5em .6em;
+  text-align: center;
+  font: 700 1.1rem/1.15 var(--condensed);
+  text-transform: uppercase;
+  letter-spacing: .025em;
+  background: #1a2431;
+  transition: background-color .16s;
+}
+.cameras a:hover { background: #2a3747; }
+.cameras a[aria-current] { color: var(--ink); background: var(--gold); }
+.cameras a:focus-visible { outline-offset: -5px; }
+.cameras a[aria-current]:focus-visible { outline-color: var(--ink); }
 .run figcaption {
   display: flex;
   flex-wrap: wrap;
@@ -238,7 +257,7 @@ h2 {
 }
 h2 span { color: var(--gold); white-space: nowrap; }
 .dispatch p { text-wrap: pretty; }
-.intro p, details p {
+.intro p, details p, td, tbody th {
   color: var(--muted);
   font-size: clamp(1.075rem, 1.4vw, 1.4rem);
 }
@@ -254,7 +273,7 @@ h2 span { color: var(--gold); white-space: nowrap; }
   align-items: end;
   justify-content: space-between;
   overflow: hidden;
-  aspect-ratio: 1.5;
+  aspect-ratio: 16/9;
   padding: .8em;
   font: 700 clamp(1.25rem, 2vw, 2.15rem)/1.15 var(--condensed);
   text-transform: uppercase;
@@ -294,13 +313,14 @@ h2 span { color: var(--gold); white-space: nowrap; }
 }
 .shots a:hover img { transform: scale(1.055); }
 .shots a:hover { color: var(--gold); }
+.shots p { margin-top: .7em; color: var(--muted); text-wrap: pretty; }
 
 .guide {
   border-block: 1px solid var(--rule);
   padding-block: clamp(3rem, 6vw, 7rem);
   align-items: start;
 }
-.guide img { width: 100%; aspect-ratio: 1.35; object-fit: cover; }
+.guide img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; }
 .guide h2 { margin-bottom: .6em; }
 details { border-bottom: 1px solid var(--rule); }
 summary {
@@ -317,13 +337,20 @@ summary::after { content: "+"; color: var(--gold); font: 500 1.2em/1 var(--mono)
 details[open] summary::after { content: "−"; }
 details p { margin-bottom: 1em; }
 strong { color: var(--paper); font-weight: 600; }
+table { width: 100%; margin-bottom: 1.2em; border-collapse: collapse; }
+th, td { padding: .5em .8em .5em 0; text-align: left; vertical-align: top; }
+th:last-child, td:last-child { padding-right: 0; }
+thead th { color: var(--gold); font: 500 .86rem/1.3 var(--mono); }
+tbody tr { border-top: 1px solid var(--rule); }
+tbody th { color: var(--paper); font-weight: 400; }
 footer { padding-block: 2.8rem; color: var(--muted); font-size: 1rem; }
-footer nav { font-weight: 500; color: var(--paper); }
+footer nav { font-weight: 500; color: var(--paper); flex-wrap: wrap; row-gap: 0; }
 
 html:has(dialog[open]) { overflow: hidden; }
 dialog {
   width: min(94vw, 138vh, 85rem);
   max-height: 95dvh;
+  overflow: auto;
   background: var(--ink);
   color: var(--paper);
   padding: 0;
@@ -346,17 +373,24 @@ dialog button {
   background: none;
   border: 0;
 }
-dialog img, dialog video {
+dialog img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16/9;
   object-fit: contain;
   max-height: 68dvh;
   background: black;
 }
-.credits, .paging span { font-size: 1rem; color: var(--muted); }
-.credits { padding: .9rem 1.25rem 1.1rem; }
-.credits a { text-decoration: underline; text-underline-offset: .15em; }
-.credits > a { display: inline-block; margin-bottom: .4rem; color: var(--gold); }
+.paging span { font-size: 1rem; color: var(--muted); }
+.paging a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--gold);
+  font-size: 1rem;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
 
 @media (min-width: 120rem) {
   .art { max-width: 160rem; margin-inline: auto; mask-image: linear-gradient(90deg, transparent, black 12%, black 92%, transparent); }
@@ -371,7 +405,6 @@ dialog img, dialog video {
   .intro { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
   .intro p { max-width: 44rem; }
   .guide { grid-template-columns: 1fr 1.3fr; }
-  .guide img { aspect-ratio: .95; object-position: 45% center; }
 }
 @media (max-width: 47rem) {
   .masthead { min-height: 4.2rem; font-size: .9rem; }
@@ -402,9 +435,9 @@ dialog img, dialog video {
   .tagline { font-size: clamp(1rem, 4.6vw, 1.6rem); }
   .worlds, .guide { border-top: 1px solid var(--rule); padding-block: 2.7rem; }
   .guide, .shots { grid-template-columns: 1fr; }
-  .shots a { aspect-ratio: 16/9; font-size: 1.55rem; }
+  .shots { gap: 1.75rem; }
+  .shots a { font-size: 1.55rem; }
   .guide { gap: 2rem; }
-  .guide img { aspect-ratio: 16/9; }
   footer { flex-direction: column-reverse; gap: 1rem; text-align: center; padding-block: 2rem; }
   footer nav { gap: 0 1.3em; justify-content: center; flex-wrap: wrap; }
 }
@@ -415,6 +448,8 @@ dialog img, dialog video {
   .build { font-size: clamp(.75rem, 3.5vw, .9rem); gap: .5em; }
   .build span { gap: .5em; }
   h2 { font-size: 8.6vw; }
+  .cameras a { font-size: 1rem; }
+  .run { scroll-margin-top: .5rem; }
   footer nav { font-size: clamp(.875rem, 4vw, 1rem); gap: 1em; }
 }
 @media (max-width: 24rem) {
